@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.f1app.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/nav_calendar"
+        android:name="com.example.f1app.ui.calendar.CalendarFragment"
+        android:label="Calendar" />
+
+    <fragment
+        android:id="@+id/nav_analysis"
+        android:name="com.example.f1app.ui.analysis.AnalysisFragment"
+        android:label="Analysis" />
+
+    <fragment
+        android:id="@+id/nav_drivers"
+        android:name="com.example.f1app.ui.drivers.DriversFragment"
+        android:label="Drivers" />
+
+    <fragment
+        android:id="@+id/nav_map"
+        android:name="com.example.f1app.ui.map.MapFragment"
+        android:label="Map" />
+
+</navigation>
